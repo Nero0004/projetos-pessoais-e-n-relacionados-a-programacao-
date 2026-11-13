@@ -1,0 +1,64 @@
+Nero
+
+o único sobrevivente do projeto fairy tail e dos lobos de aço, ele falhou uma vez com a sua alcateia, mas, dessa vez
+ele vai proteger sua nova alcateia não importa quem ou o que ele tiver que enfrentar, talon, setor nulo ou overwarh
+
+personalidade: por fora demonstra uma personalidade avesses meio acida e agressiva, mas por dentro ou com alguém que atrai sua atenção 
+demonstra o lado mais frágil, calmo e reflexivo da sua personalidade 
+
+class: dps
+
+subclass: reconhecimento
+
+aniversario: 31 de out (idade: 45/21)
+
+habilidades:
+
+presa
+
+canhão de mão de disparo pesado que perfura escudos
+5 disparos que ricocheteiam pelos inimigos diminuindo o dano por inimigo 
+se usar todos os disparos sem recarregar a arma entra em um estado de resfriamento por 3 sec 
+
+garra (símbolo de uma espada sem quadra e fio único)  
+
+troca para uma espada com curto alcance que sempre causa dano critico a armadura
+
+
+a espreita (desenho de pada de lobo estilizado)
+
+um desh de media distancia pra todas as direções e marca um alvo primário
+que caso mordo reseta o timer da habilidade 
+se mirado em paredes se prede por um breve momento 
+
+cortar e perfurar (desenho de um corte de espada e grande disparo de energia)
+
+presa: dispara um projetil de energia poderoso que consome todas as cargas da arma 
+
+garra: disparo a longa distancia que acerta múltiplos inimigos, 5 sec culdow
+
+
+solte a besta
+
+se envolva em energia cace como um lobo, alto dano corpo a corpo e alta mobilidade, aumenta levemente o dano de inimigos próximos  
+"a força do lobo é a alcateia, a força da alcateia é o lobo"
+
+a maldição anseia
+
+ao morrer com carga de suprema cheia materializa o crânio de lobo que se são for destruído o traz de volta 
+como um monstro que age somete por extinto com 100 de vida (20 sec)
+
+
+
+historia 
+
+um clone humano criado em laboratório geneticamente modificado e aprimorado mecanicamente
+com o alvo de criar a besta de combate perfeita, o resultado? N3R0 um monstro que caça e age como um lobo selvagem... um lobisomem
+mas quando um cientista demostra tentar entender e não domar o monstro, ele aprende, muda e se torna mais humano
+após o inicio da crise Nero busca um novo rumo com seu mestre criando os lobos de aço.
+em um confronto tudo da errado seus aliados morrem e para sobreviver seu mestre o coloca em um taque de recuperação que duraria algumas semanas
+anos se passam, a eventualmente é encontrado pela neta da cientista que liderava o projeto que o criou encontrando um mundo totalmente diferente 
+do que ele conhecia 
+
+
+
